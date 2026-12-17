@@ -82,3 +82,10 @@ body {
     color: white;
     transform: translateY(-2px);
 }
+.content h2 {
+    color: #526b55;
+    font-family: Georgia, serif;
+    border-bottom: 2px solid #d3dfd0;
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
