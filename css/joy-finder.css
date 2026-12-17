@@ -1,0 +1,28 @@
+
+body {
+    background-color: #e8eee5;
+    color: #354435;
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+.header {
+    background-color: #526b55;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.header h1 {
+    font-size: 36px;
+}
+
+.content {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: center;
+    line-height: 1.7;
+}
