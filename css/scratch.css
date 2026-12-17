@@ -113,23 +113,27 @@ body {
     border-radius: 8px;
 }
 .joy-finder-link {
-    text-align: center;
-    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    margin: 25px 0;
 }
 
 .joy-finder-link a {
     display: inline-block;
-    background-color: #526b55;
-    color: white;
+    background: #d3dfd0;
+    color: #354435;
     padding: 12px 26px;
+    border: 1px solid #b5c7b2;
     border-radius: 25px;
     text-decoration: none;
     font-family: Georgia, serif;
+    font-size: 15px;
     font-weight: bold;
     transition: 0.3s ease;
 }
 
 .joy-finder-link a:hover {
-    background-color: #354435;
+    background: #526b55;
+    color: white;
     transform: translateY(-2px);
 }
