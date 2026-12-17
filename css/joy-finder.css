@@ -68,11 +68,16 @@ body {
     padding: 20px;
     background-color: #d3dfd0;
 }
-
+.navigation {
+    text-align: center;
+    padding: 20px;
+    background-color: #d3dfd0;
+}
 .navigation a {
     color: #354435;
     font-weight: bold;
     text-decoration: none;
+    margin: 0 8px;
 }
 
 .navigation a:hover {
