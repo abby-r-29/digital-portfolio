@@ -26,3 +26,40 @@ body {
     text-align: center;
     line-height: 1.7;
 }
+.content h2 {
+    color: #526b55;
+}
+
+.content select {
+    padding: 12px;
+    border: 1px solid #b5c7b2;
+    border-radius: 8px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.content button {
+    background-color: #526b55;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.content button:hover {
+    background-color: #354435;
+    transform: translateY(-2px);
+}
+
+#result {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #e8eee5;
+    border-radius: 10px;
+    min-height: 50px;
+}
