@@ -63,3 +63,19 @@ body {
     border-radius: 10px;
     min-height: 50px;
 }
+.navigation {
+    text-align: center;
+    padding: 20px;
+    background-color: #d3dfd0;
+}
+
+.navigation a {
+    color: #354435;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navigation a:hover {
+    color: #526b55;
+    text-decoration: underline;
+}
