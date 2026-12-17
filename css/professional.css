@@ -1,1 +1,74 @@
+/* =================================
+   ABIGAIL REEDY - PROFESSIONAL SITE
+   ================================= */
+
+/* Main website styling */
+body {
+    background-color: #F8F6F2;
+    color: #38342F;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #F8F6F2;
+    border-bottom: 1px solid #DED8CF;
+    padding: 18px 0;
+}
+
+/* Website name and headings */
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #38342F;
+}
+
+/* Main introduction section */
+.hero {
+    padding: 100px 0 80px;
+}
+
+/* Small introduction text */
+.hero-subtitle {
+    color: #8A7968;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+/* Section styling */
+.section-padding {
+    padding: 65px 0;
+}
+
+/* Experience and education cards */
+.resume-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E7E1D8;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.btn-custom {
+    background-color: #746452;
+    color: white;
+    border-radius: 4px;
+    padding: 12px 25px;
+    text-decoration: none;
+}
+
+.btn-custom:hover {
+    background-color: #554A3D;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #EDE8E1;
+    padding: 25px;
+    text-align: center;
+    color: #746452;
+}
 
