@@ -6,7 +6,55 @@
     <title>The Joy Finder</title>
     <link rel="stylesheet" href="css/joy-finder.css">
 </head>
+<script>
+    function findJoy() {
+        const type = document.getElementById("activityType").value;
+        const result = document.getElementById("result");
 
+        const activities = {
+            outdoors: [
+                "Go for a walk and explore somewhere new.",
+                "Find a scenic spot and watch the sunset.",
+                "Go on a short hike and enjoy the fresh air.",
+                "Take a bike ride somewhere you've never been."
+            ],
+            creative: [
+                "Try baking a new treat.",
+                "Make a playlist of songs that make you happy.",
+                "Try painting or drawing something.",
+                "Learn a few steps of a new dance style."
+            ],
+            social: [
+                "Call a friend or family member you haven't talked to recently.",
+                "Plan a game night with friends.",
+                "Invite someone to get a treat with you.",
+                "Write a note to someone who has made a difference in your life."
+            ],
+            relaxing: [
+                "Spend some time reading a book.",
+                "Make your favorite warm drink and enjoy a quiet moment.",
+                "Take a break from screens and listen to music.",
+                "Write down a few things you're grateful for."
+            ],
+            adventure: [
+                "Explore a new place in your town.",
+                "Try a restaurant or café you've never visited.",
+                "Plan a spontaneous day trip.",
+                "Try an activity you've always wanted to learn."
+            ]
+        };
+
+        if (type === "") {
+            result.innerHTML = "<p>Please choose a mood first!</p>";
+            return;
+        }
+
+        const options = activities[type];
+        const suggestion = options[Math.floor(Math.random() * options.length)];
+
+        result.innerHTML = "<h3>Your Joy Idea:</h3><p>" + suggestion + "</p>";
+    }
+</script>
 <body>
 
     <div class="header">
