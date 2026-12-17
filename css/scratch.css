@@ -90,7 +90,8 @@ body {
     margin-top: 30px;
 }
 .tableau-container {
-    margin: 30px 0;
+    max-width: 650px;
+    margin: 30px auto;
     padding: 20px;
     background-color: #e8eee5;
     border-radius: 12px;
@@ -99,12 +100,14 @@ body {
 
 .tableau-container h3 {
     color: #526b55;
+    margin-top: 0;
     margin-bottom: 15px;
+    font-size: 22px;
 }
 
 .tableau-container iframe {
     width: 100%;
-    min-height: 600px;
+    height: 420px;
     border: none;
     border-radius: 8px;
 }
