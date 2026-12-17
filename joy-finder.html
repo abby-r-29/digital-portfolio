@@ -14,9 +14,30 @@
         <p>Find a little joy in your day!</p>
     </div>
 
-    <div class="content">
+   <div class="content">
 
+    <h2>What would bring you joy today?</h2>
+
+    <p>Choose the kind of activity you're in the mood for,
+    and let The Joy Finder give you an idea!</p>
+
+    <select id="activityType">
+        <option value="">Choose your mood...</option>
+        <option value="outdoors">Something outdoors</option>
+        <option value="creative">Something creative</option>
+        <option value="social">Something social</option>
+        <option value="relaxing">Something relaxing</option>
+        <option value="adventure">Something adventurous</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="findJoy()">Find My Joy!</button>
+
+    <div id="result">
+        <p>Your activity suggestion will appear here!</p>
     </div>
 
+</div>
 </body>
 </html>
