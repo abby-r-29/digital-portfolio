@@ -55,8 +55,8 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 35px;
-    max-width: 680px;
+    gap: 45px;
+    max-width: 780px;
     margin: 30px auto 40px;
 }
 
