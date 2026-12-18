@@ -55,9 +55,9 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 25px;
-    max-width: 700px;
-    margin: 25px auto;
+    gap: 35px;
+    max-width: 680px;
+    margin: 30px auto 40px;
 }
 
 .video-embed {
@@ -66,33 +66,46 @@ body {
 }
 
 .video-embed iframe {
+    display: block;
     width: 100%;
     aspect-ratio: 16 / 9;
     height: auto;
     border: none;
     border-radius: 10px;
 }
+
 .video-button-wrapper {
     flex: 1;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
+
 .video-button-wrapper p {
     color: #354435;
-    margin-bottom: 15px;
+    margin: 0 0 18px;
+    font-size: 16px;
+    line-height: 1.5;
 }
+
 .video-button {
     display: inline-block;
+    max-width: 260px;
     background: #d3dfd0;
     color: #354435;
-    padding: 12px 20px;
+    padding: 12px 18px;
     border: 1px solid #b5c7b2;
     border-radius: 25px;
     text-decoration: none;
     font-family: Georgia, serif;
     font-size: 14px;
     font-weight: bold;
+    line-height: 1.5;
     transition: 0.3s ease;
 }
+
 .video-button:hover {
     background: #526b55;
     color: white;
@@ -102,14 +115,14 @@ body {
 @media (max-width: 600px) {
     .video-container {
         flex-direction: column;
+        gap: 20px;
     }
 
     .video-embed,
     .video-button-wrapper {
         width: 100%;
     }
-}
-.content h2 {
+}.content h2 {
     color: #526b55;
     font-family: Georgia, serif;
     border-bottom: 2px solid #d3dfd0;
