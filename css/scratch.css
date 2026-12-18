@@ -58,6 +58,9 @@ body {
     column-gap: 65px;
     max-width: 850px;
     margin: 35px auto 45px;
+    padding: 25px;
+    background-color: #f1f5ef;
+    border-radius: 20px;
 }
 
 .video-embed {
